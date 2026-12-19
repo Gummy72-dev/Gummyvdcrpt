@@ -2,7 +2,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 
-namespace Vdcrpt
+namespace GummyVdcrpt
 {
     // TODO: Note at top of Video.cs also applies here. Don't build anything new with this, it's going to be redone
     public static class Effects
