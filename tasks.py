@@ -22,9 +22,9 @@ DIST = Path("dist")
 SRC = Path("src")
 RESOURCES = Path("resources")
 
-SLN_FILE = Path("Vdcrpt.sln")
-PROJECT_DIR = SRC / "Vdcrpt.Desktop"
-CSPROJ_FILE = PROJECT_DIR / "Vdcrpt.Desktop.csproj"
+SLN_FILE = Path("GummyVdcrpt.sln")
+PROJECT_DIR = SRC / "GummyVdcrpt.Desktop"
+CSPROJ_FILE = PROJECT_DIR / "GummyVdcrpt.Desktop.csproj"
 
 
 def check_dir():
@@ -187,7 +187,7 @@ def dist(c, runtime=""):
             urlretrieve(appimagetool_url, appimagetool)
             c.run(f"chmod +x {appimagetool}")
 
-        appimage_path = dist_path / f"vdcrpt-{version}-{runtime}.AppImage"
+        appimage_path = dist_path / f"gummyvdcrpt-{version}-{runtime}.AppImage"
         c.run(f"ARCH=x86_64 {appimagetool} {appdir_path} {appimage_path}")
         c.run(f"chmod +x {appimage_path}")
 
@@ -209,7 +209,7 @@ def dist(c, runtime=""):
 
         shutil.copy(ffmpeg_path, bundle_path / "Contents/MacOS/ffmpeg")
         shutil.copy(
-            RESOURCES / "vdcrpt.icns",
+            RESOURCES / "gummyvdcrpt.icns",
             bundle_path / "Contents/Resources/vdcrpt.icns",
         )
 
