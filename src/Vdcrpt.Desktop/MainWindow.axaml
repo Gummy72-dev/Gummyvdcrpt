@@ -2,14 +2,14 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:v="clr-namespace:Vdcrpt.Desktop"
+        xmlns:v="clr-namespace:GummyVdcrpt.Desktop"
         mc:Ignorable="d"
         Width="560" Height="700"
         MinWidth="350" MinHeight="500"
-        x:Class="Vdcrpt.Desktop.MainWindow"
+        x:Class="GummyVdcrpt.Desktop.MainWindow"
         x:Name="Window"
         Icon="/Assets/Icon.ico"
-        Title="vdcrpt">
+        Title="gummyvdcrpt">
 	<Window.Styles>
 		<Style Selector="StackPanel.FieldGroup">
 			<Setter Property="Spacing" Value="8"/>
@@ -29,9 +29,9 @@
                 </MenuItem>
                 <MenuItem Header="Help">
                         <MenuItem Header="Open itch.io Page..." Command="{Binding OpenUrl}"
-                                        CommandParameter="https://branchpanic.itch.io/vdcrpt" />
+                                        CommandParameter="https://Gummy72-dev.itch.io/Gummyvdcrpt" />
                         <MenuItem Header="Open GitHub Page..." Command="{Binding OpenUrl}"
-                                        CommandParameter="https://github.com/branchpanic/vdcrpt" />
+                                        CommandParameter="https://github.com/Gummy72-dev/Gummyvdcrpt" />
                 </MenuItem>
         </Menu>
 
@@ -39,7 +39,7 @@
 		    <StackPanel>
                 <Border Background="#222" Margin="0 0 0 8">
                     <StackPanel Margin="20" Spacing="4">
-                        <TextBlock FontSize="24">vdcrpt</TextBlock>
+                        <TextBlock FontSize="24">gummyvdcrpt</TextBlock>
                         <TextBlock Text="{Binding VersionText}" />
                     </StackPanel>
                 </Border>
