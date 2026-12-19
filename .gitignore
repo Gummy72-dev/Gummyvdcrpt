@@ -7,7 +7,7 @@ obj/
 
 *.user
 
-*.vdcrpt-data
+*.gummyvdcrpt-data
 *.mp4
 
 temp/
