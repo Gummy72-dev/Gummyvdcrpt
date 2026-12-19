@@ -6,7 +6,7 @@
     </PropertyGroup>
 
     <ItemGroup>
-      <ProjectReference Include="..\Vdcrpt\Vdcrpt.csproj" />
+      <ProjectReference Include="..\GummyVdcrpt\GummyVdcrpt.csproj" />
     </ItemGroup>
 
     <ItemGroup>
