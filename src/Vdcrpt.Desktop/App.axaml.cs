@@ -2,7 +2,7 @@ using Avalonia;
 using Avalonia.Controls.ApplicationLifetimes;
 using Avalonia.Markup.Xaml;
 
-namespace Vdcrpt.Desktop;
+namespace GummyVdcrpt.Desktop;
 
 public class App : Application
 {
