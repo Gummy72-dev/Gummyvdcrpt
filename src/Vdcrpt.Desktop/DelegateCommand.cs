@@ -1,7 +1,7 @@
 ﻿using System;
 using System.Windows.Input;
 
-namespace Vdcrpt.Desktop;
+namespace GummyVdcrpt.Desktop;
 
 class DelegateCommand : ICommand
 {
