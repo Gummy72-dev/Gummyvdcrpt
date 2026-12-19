@@ -14,8 +14,8 @@
         <BuiltInComInteropSupport>true</BuiltInComInteropSupport> 
         <Nullable>enable</Nullable>
 
-        <Company>branchpanic</Company>
-        <Product>vdcrpt</Product>
+        <Company>Gummy72-dev</Company>
+        <Product>gummyvdcrpt</Product>
 
         <Version>22.09.01</Version>
         <AssemblyVersion>$(Version)</AssemblyVersion>
@@ -31,7 +31,7 @@
     </ItemGroup>
     
     <ItemGroup>
-        <ProjectReference Include="..\Vdcrpt\Vdcrpt.csproj" />
+        <ProjectReference Include="..\GummyVdcrpt\GummyVdcrpt.csproj" />
     </ItemGroup>
     
     <ItemGroup>
@@ -47,12 +47,12 @@
     
     <PropertyGroup>
         <CFBundleName>vdcrpt</CFBundleName>
-        <CFBundleDisplayName>vdcrpt</CFBundleDisplayName>
-        <CFBundleIdentifier>me.branchpanic.vdcrpt</CFBundleIdentifier>
+        <CFBundleDisplayName>gummyvdcrpt</CFBundleDisplayName>
+        <CFBundleIdentifier>me.Gummy72-dev.gummyvdcrpt</CFBundleIdentifier>
         <CFBundleShortVersionString>$(Version)</CFBundleShortVersionString>
         <CFBundleVersion>$(Version)</CFBundleVersion>
-        <CFBundleExecutable>Vdcrpt.Desktop</CFBundleExecutable>
-        <CFBundleIconFile>vdcrpt.icns</CFBundleIconFile>
+        <CFBundleExecutable>GummyVdcrpt.Desktop</CFBundleExecutable>
+        <CFBundleIconFile>gummyvdcrpt.icns</CFBundleIconFile>
         <NSPrincipalClass>NSApplication</NSPrincipalClass>
         <NSHighResolutionCapable>true</NSHighResolutionCapable>
     </PropertyGroup>
