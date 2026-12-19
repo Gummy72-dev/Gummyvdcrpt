@@ -15,7 +15,7 @@ using Avalonia.Data;
 using FFMpegCore.Exceptions;
 using JetBrains.Annotations;
 
-namespace Vdcrpt.Desktop;
+namespace GummyVdcrpt.Desktop;
 
 // TODO: This should be broken into smaller components
 public sealed class MainWindowViewModel : INotifyPropertyChanged
