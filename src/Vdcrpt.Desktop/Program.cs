@@ -1,7 +1,7 @@
 ﻿using System;
 using Avalonia;
 
-namespace Vdcrpt.Desktop;
+namespace GummyVdcrpt.Desktop;
 
 class Program
 {
