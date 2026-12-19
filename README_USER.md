@@ -1,6 +1,6 @@
-# vdcrpt
+# gummyvdcrpt
 
-Thank you for downloading vdcrpt!
+Thank you for downloading gummyvdcrpt!
 
 If you like the program, consider donating, sharing, and/or tagging your
 creations with #vdcrpt.
@@ -19,14 +19,14 @@ itch.io.
 1. Extract all of the files in this archive to a directory. Keep all of the
    files together in the same folder.
 
-2. Run vdcrpt.exe.
+2. Run gummyvdcrpt.exe.
 
 ### macOS
 
-1. Extract vdcrpt.app from this archive, optionally moving it to the
+1. Extract gummyvdcrpt.app from this archive, optionally moving it to the
    Applications folder.
 
-2. Right click vdcrpt and select Open.
+2. Right click gummyvdcrpt and select Open.
 
 3. Select "Open" at the prompt.
 
@@ -46,6 +46,6 @@ itch.io.
 
 ## Resources
 
-* Downloads, info, ratings, comments - https://branchpanic.itch.io/vdcrpt
-* Source code, contributions, bug reports - https://github.com/branchpanic/vdcrpt
-* Follow @branchpanic on Twitter - https://twitter.com/branchpanic
+* Downloads, info, ratings, comments - https://Gummy72-dev.itch.io/vdcrpt
+* Source code, contributions, bug reports - https://github.com/Gummy72-dev/gummyvdcrpt
+* Follow @Gummy72-dev on X - https://x.com/Gummy72-dev
