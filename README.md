@@ -1,8 +1,8 @@
-# vdcrpt
+# GummyVdcrpt
 
 Video corruptor. Note: can produce loud audio and flashing imagery.
 
-Download releases at https://branchpanic.itch.io/vdcrpt.
+Download releases at https://branchpanic.itch.io/gummyvdcrpt.
 
 ## Release Instructions
 
