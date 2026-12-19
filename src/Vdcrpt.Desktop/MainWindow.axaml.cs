@@ -5,7 +5,7 @@ using Avalonia.Input;
 using Avalonia.Interactivity;
 using Avalonia.Markup.Xaml;
 
-namespace Vdcrpt.Desktop;
+namespace GummyVdcrpt.Desktop;
 
 public partial class MainWindow : Window
 {
