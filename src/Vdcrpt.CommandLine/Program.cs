@@ -2,7 +2,7 @@
 using System.IO;
 using CommandLine;
 
-namespace Vdcrpt.CommandLine
+namespace GummyVdcrpt.CommandLine
 {
     // ReSharper disable once ClassNeverInstantiated.Global
     internal class Args
