@@ -1,6 +1,6 @@
 ﻿# Changelog
 
-## [22.09.01]
+## [26.12.25]
 
 ### Changes
 
@@ -13,7 +13,7 @@
 - Glitchy resizing (window lags, blue artifacts sometimes appear?) on Linux
 - Issues from 22.04.01 remain
 
-## [22.04.01]
+## [26.12.19]
 
 ### Changes
 
