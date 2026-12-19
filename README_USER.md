@@ -3,7 +3,7 @@
 Thank you for downloading gummyvdcrpt!
 
 If you like the program, consider donating, sharing, and/or tagging your
-creations with #vdcrpt.
+creations with #gummyvdcrpt.
 
 Found a bug or have feedback? Open a GitHub issue or leave a comment on
 itch.io.
